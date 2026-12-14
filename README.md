@@ -1,1 +1,1 @@
-These are files completed from going through the linkedin learning course [training neural networks in python](https://www.linkedin.com/learning/training-neural-networks-in-python-17058600/
+These are files completed from going through the linkedin learning course [training neural networks in python](https://www.linkedin.com/learning/training-neural-networks-in-python-17058600/)
